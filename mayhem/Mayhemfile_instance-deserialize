@@ -1,0 +1,11 @@
+project: savantenvs/akri
+target: instance-deserialize
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/instance-deserialize/testsuite
+
+cmds:
+  - cmd: /mayhem/instance-deserialize
+    libfuzzer: true
+    timeout: 5

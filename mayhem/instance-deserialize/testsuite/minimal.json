@@ -1,0 +1,1 @@
+{"apiVersion":"akri.sh/v0","kind":"Instance","metadata":{"name":"akri-debug-echo-abc","namespace":"default"},"spec":{"configurationName":"akri-debug-echo","cdiName":"akri.sh/akri-debug-echo=abc","brokerProperties":{"a":"b"},"shared":false,"nodes":["node-a"],"deviceUsage":{"akri-debug-echo-abc-0":""}}}

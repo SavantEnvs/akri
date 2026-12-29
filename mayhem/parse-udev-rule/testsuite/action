@@ -1,0 +1,1 @@
+ACTION=="add", NAME="foo", SYMLINK+="bar", GROUP:="video"

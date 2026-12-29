@@ -1,0 +1,1 @@
+SUBSYSTEM=="usb", ATTRS{idVendor}=="046d", ENV{ID_MODEL}=="C920", TAG=="seat", DRIVERS=="uvcvideo"

@@ -1,0 +1,11 @@
+project: savantenvs/akri
+target: discovery-details-deserialize
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/discovery-details-deserialize/testsuite
+
+cmds:
+  - cmd: /mayhem/discovery-details-deserialize
+    libfuzzer: true
+    timeout: 5

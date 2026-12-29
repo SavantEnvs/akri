@@ -1,0 +1,11 @@
+project: savantenvs/akri
+target: parse-udev-rule
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse-udev-rule/testsuite
+
+cmds:
+  - cmd: /mayhem/parse-udev-rule
+    libfuzzer: true
+    timeout: 5

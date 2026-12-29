@@ -1,0 +1,17 @@
+apiVersion: akri.sh/v0
+kind: Configuration
+metadata:
+  name: akri-udev
+  namespace: default
+spec:
+  discoveryHandler:
+    name: udev
+    discoveryDetails: |+
+      udevRules:
+      - 'SUBSYSTEM=="video4linux"'
+  capacity: 1
+  brokerSpec:
+    brokerPodSpec:
+      containers:
+      - name: c
+        image: busybox

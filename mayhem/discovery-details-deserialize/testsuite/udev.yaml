@@ -1,0 +1,4 @@
+udevRules:
+- SUBSYSTEM=="usb"
+groupRecursive: true
+permissions: rw

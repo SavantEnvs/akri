@@ -1,0 +1,1 @@
+{"apiVersion":"akri.sh/v0","kind":"Configuration","metadata":{"name":"akri-debug-echo","namespace":"default"},"spec":{"discoveryHandler":{"name":"debugEcho","discoveryDetails":"descriptions:\n- foo\n"},"capacity":2,"brokerProperties":{"k":"v"}}}

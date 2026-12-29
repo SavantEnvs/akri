@@ -1,0 +1,6 @@
+mayhem/fuzz/src/udev_rule_grammar.pest
+mayhem/fuzz/target/
+mayhem/test-bins.txt
+target-tests/
+ctrf-report.json
+mayhem/fuzz/dwarf3_anchor.o
